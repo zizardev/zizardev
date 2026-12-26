@@ -10,7 +10,7 @@
 <h2 align="center">Tools</h2>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,html,css,js,windows,fedora,obsidian" />
+    <img src="https://skillicons.dev/icons?i=py,html,css,js,windows,linux,obsidian" />
   </a>
 </p>
 
